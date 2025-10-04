@@ -114,7 +114,7 @@ body {
 }
 
 .rbx-icon-default-navigation,.rbx-icon-nav-menu,.rbx-icon-nav-robux,.rbx-icon-nav-tix,.rbx-icon-nav-settings,.rbx-icon-nav-search,.rbx-icon-nav-home,.rbx-icon-nav-profile,.rbx-icon-nav-message,.rbx-icon-nav-friends,.rbx-icon-nav-charactercustomizer,.rbx-icon-nav-inventory,.rbx-icon-nav-trade,.rbx-icon-nav-group,.rbx-icon-nav-forum,.rbx-icon-nav-blog,.rbx-icon-nav-search-white,.rbx-icon-nav-shop {
-    background-image: url(/static/svg/navigation.svg);
+    background-image: url(https://vortexi.us/static/svg/navigation.svg);
     background-repeat: no-repeat;
     background-size: auto auto;
     width: 28px;
@@ -327,7 +327,7 @@ button:hover .rbx-icon-nav-shop,a:hover .rbx-icon-nav-shop {
 }
 
 .rbx-icon-default-bc,.rbx-icon-bc,.rbx-icon-tbc,.rbx-icon-obc, .rbx-icon-negative-bc, .rbx-icon-negative-tbc, .rbx-icon-negative-obc{
-    background-image: url(/static/img/Style/bc.svg);
+    background-image: url(https://vortexi.us/static/img/Style/bc.svg);
     background-repeat: no-repeat;
     background-size: auto auto;
     width: 52px;
@@ -336,7 +336,7 @@ button:hover .rbx-icon-nav-shop,a:hover .rbx-icon-nav-shop {
 }
 
 .rbx-icon-default-iconlabels,.rbx-icon-bc-label,.rbx-icon-tbc-label,.rbx-icon-obc-label,.rbx-icon-limited-label,.rbx-icon-limited-bc-label,.rbx-icon-limited-tbc-label,.rbx-icon-limited-obc-label,.rbx-icon-limited-unique-label,.rbx-icon-limited-unique-bc-label,.rbx-icon-limited-unique-tbc-label,.rbx-icon-limited-unique-obc-label {
-    background-image: url(/static/img/Style/icon_labels.svg);
+    background-image: url(https://vortexi.us/static/img/Style/icon_labels.svg);
     background-repeat: no-repeat;
     background-size: auto auto;
     width: 110px;
@@ -420,4 +420,5 @@ button:hover .rbx-icon-nav-shop,a:hover .rbx-icon-nav-shop {
 
 .rbx-icon-limited-unique-obc-label {
     background-position: 0 -180px;
+
 }
